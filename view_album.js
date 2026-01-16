@@ -13,10 +13,12 @@ let nextBtn = null;
 let img = null;
 let photoTitle = null;
 let backBtn = null;
+let photoTime = null;
+
 
 
 async function showPhotoes() {
- // 🔧 修复 1：从 URL 获取 album_id
+ // get URL from album_id
     const urlParams = new URLSearchParams(window.location.search);
     const albumId = urlParams.get('album_id');
     
@@ -27,7 +29,7 @@ async function showPhotoes() {
         return;
     }
 
-    // 🔧 修复 2：传递 album_id 给 PHP
+    // send album_id to PHP
     let response = await fetch(`view_album_get_photoes.php?album_id=${albumId}`);
     photoes = await response.json();
 
@@ -42,23 +44,25 @@ async function showPhotoes() {
     const photoCard = document.createElement('div');
     photoCard.className = 'photo_item';
 
-
     photoTitle = document.createElement('h3');
     photoCard.appendChild(photoTitle);
+    photoTime=document.createElement('h4');
+    photoCard.appendChild(photoTime);
     img = document.createElement('img');
     imgContainer = document.createElement('div');
     imgContainer.id = "img-container";
-    // img.src = photo.photo_path;
-    // img.alt = photo.photo_name;
+    
+
+    //img.src = photo.photo_path;
+    //img.alt = photo.photo_name;
     img.id = "album-image";
     photoCard.appendChild(imgContainer);
     imgContainer.appendChild(img);
-     console.log("API Response:", photoes);
-    console.log("Type of photoes:", typeof photoes);
-    console.log("Is Array?", Array.isArray(photoes));
-    console.log("Length:", photoes.length);
-    console.log("First item:", photoes[0]);
-
+    // console.log("API Response:", photoes);
+    // console.log("Type of photoes:", typeof photoes);
+    // console.log("Is Array?", Array.isArray(photoes));
+    // console.log("Length:", photoes.length);
+    // console.log("First item:", photoes[0]);
 
     //title.textContent = photo.photo_name;
 
@@ -141,7 +145,10 @@ function showPreviousImage() {
 function updateImage() {
     img.src = photoes[currentIndex].photo_path ;
     img.alt = photoes[currentIndex].photo_name;
-    photoTitle.textContent = photoes[currentIndex].photo_name;  // 更新名称
+    //img.time= photoes[currentIndex].created_at; //add photo 
+    photoTitle.textContent = "image name:"+photoes[currentIndex].photo_name;  // 更新名称
+    photoTime.textContent = "upload time:"+photoes[currentIndex].created_at;  // 更新上传时间
+    
 }
 
 
