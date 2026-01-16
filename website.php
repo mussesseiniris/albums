@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Iris's website</title>
+    <title>Iris's photo album</title>
     <link rel="stylesheet" href="website.css">
     <link rel="">
 </head>
