@@ -1,0 +1,249 @@
+@font-face {
+  font-family: "dotFont";
+  src: url(./fonts/dover-thyssenkrupp-impulse.otf.woff2);
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  background-image: linear-gradient(
+    rgba(146, 197, 216, 0.5),
+    rgba(241, 180, 228, 0.3)
+  );
+  min-height: 100vh;
+}
+
+.header_grid {
+  display: grid;
+  grid-template:
+    "photo nav"
+    /2.5fr 1.5fr;
+  background-color: rgba(222, 144, 198, 0.64);
+  padding: 20px;
+}
+
+#My photoes {
+  grid-area: photo;
+  padding-left: 50px;
+  font-size: 1.5rem;
+}
+
+#nav {
+  grid-area: nav;
+  /* background-color: rgb(168, 215, 233,0.5); */
+  display: flex;
+  justify-content: space-between;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+#nav a {
+  color: rgb(168, 215, 233);
+  font-size: 1.2rem;
+}
+
+#hero-section {
+  min-height: 100vh;
+  margin: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)),
+    url(./imgs/background-img.jpg);
+  /* background-color: pink; */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.iris {
+  font-family: "dotFont";
+  font-size: 10rem;
+  color: darkslateblue;
+  text-align: center;
+}
+
+#image {
+  text-align: center;
+  padding: 20px;
+}
+
+.albums {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  align-items: center;
+}
+
+.album-item {
+  background-color: rgb(245, 241, 236);
+  width: 200px;
+  height: 300px;
+  border: 2px solid #e491d4;
+  border-radius: 10px;
+  padding: 10px;
+  align-items: center;
+}
+
+.albums img {
+  max-width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  height: 180px;
+  
+}
+
+.albums h3 {
+  font-size: 16px;
+  color: pink;
+  text-align: left;
+  
+}
+
+.albums p {
+  font-size: 16px;
+  color: rgb(131, 127, 127);
+  text-align: left;
+}
+
+#imgDetail {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+
+.photo_item {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  width: 600px;
+  object-fit: cover;
+}
+
+#showImg {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+#img-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 500px;
+    height: 500px;
+    background-color:rgb(245, 241, 236,0.3);
+    border-radius: 10px;
+    /* border: 2px solid #e491d4; */
+    padding:10px;
+    /* margin: 0 auto; */
+}
+
+
+ #album-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+  /* border: 2px solid #d3c6d0;  */
+  /* border-radius: 10px; */
+  /* padding: 10px; */
+  /* background-color: rgb(131, 127, 127, 0.2); */
+} 
+
+.button-container {
+  text-align: center;
+  padding-top: 20px;
+}
+
+#form {
+  text-align: center;
+}
+
+#btnCreate {
+  margin: 20px;
+  padding: 10px 20px;
+  color: pink;
+  background-color: #e491d4;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#modal {
+  position: fixed;
+  display: none;
+  z-index: 1000;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  align-content: center;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+  width: auto;
+  min-width: 900px;
+  min-height: 650px;
+  height: auto;
+  max-width: 80vw;
+  max-height: 80vh;
+  background-color: #e491d4;
+  overflow: auto;
+}
+
+#modal > * {
+  display: flex;
+  flex-direction: column; 
+  width: 100%;
+  margin: 15px 0;
+}
+
+#btnClose {
+  max-width: 10%;
+  text-align: center;
+  margin-left: auto;
+  align-self: flex-end;
+}
+
+#textDes{
+  height: 150px;
+  width: 100%;
+  resize: none;
+}
+
+#input {
+    width: 100%;
+}
+
+#btnCreal {
+   margin: 50px auto 0; 
+   text-align: center;
+   width: 30%;
+  
+}
+#form1 {
+    display: flex;
+    align-items: center;
+    background-color: skyblue;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius: 10px;
+    border-color: #e491d4;
+    border: 2px;
+}
